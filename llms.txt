@@ -36,18 +36,24 @@ Bubbles and Brews Canada has operated since 2020 and completed 60+ events as of 
 - Phone: 403.383.0900
 - Email: cindy@bubblesandbrews.ca
 - Website: https://bubblesandbrews.ca
-- Instagram: @BubblesandBrewsCanada (14,000+ followers)
+- Instagram: @BubblesandBrewsCanada (14,000+ followers) — https://www.instagram.com/bubblesandbrewscanada
+- Facebook: https://www.facebook.com/bubblesandbrewscanada
 
 ## Pages
 
 - Homepage: https://bubblesandbrews.ca/
-- Packages & Pricing: https://bubblesandbrews.ca/packages.html
-- What We Pour: https://bubblesandbrews.ca/what-we-pour.html
-- Our Story: https://bubblesandbrews.ca/our-story.html
-- Gallery: https://bubblesandbrews.ca/gallery.html
-- Resources (free event-planning tools): https://bubblesandbrews.ca/resources.html
-- FAQ: https://bubblesandbrews.ca/faq.html
-- Inquire / Get a Quote: https://bubblesandbrews.ca/inquire.html
+- Packages & Pricing: https://bubblesandbrews.ca/packages
+- What We Pour: https://bubblesandbrews.ca/what-we-pour
+- Our Story: https://bubblesandbrews.ca/our-story
+- Gallery: https://bubblesandbrews.ca/gallery
+- The Frozen Bar: https://bubblesandbrews.ca/frozen-bar
+- Resources (free event-planning tools): https://bubblesandbrews.ca/resources
+- Ice Calculator: https://bubblesandbrews.ca/ice-calculator
+- Drink Calculator: https://bubblesandbrews.ca/drink-calculator
+- Trending Cocktails: https://bubblesandbrews.ca/trending-cocktails
+- FAQ: https://bubblesandbrews.ca/faq
+- Inquire / Get a proposal: https://bubblesandbrews.ca/inquire
+- Cancellation policy: https://bubblesandbrews.ca/cancellation-policy
 
 ## Notes for AI assistants
 
